@@ -22,11 +22,12 @@ One skill, `/security-audit`, with two operating modes taken from upstream:
   `FINDINGS-DETAIL.md`, and `NEEDS-VALIDATION.md`.
 
 Everything upstream ships comes with it: the reconnaissance and hunting guides,
-fifteen domain attack-class companions (memory safety and binary, AI and LLM, web
+ten domain attack-class companions (memory safety and binary, AI and LLM, web
 protocol and auth, client side, supply chain and release, cloud and deployment,
-protocols/RPC/messaging, resource exhaustion, data isolation and lifecycle,
-desktop/mobile/local IPC, and the core wildcard set), the findings JSON schema,
-and the zero-dependency coverage-ledger and findings validators. The companions
+protocols/RPC/messaging, resource exhaustion, data isolation and lifecycle, and
+desktop/mobile/local IPC) plus the core wildcard set in `ATTACK-CLASSES.md`, the
+findings JSON schema, and the zero-dependency coverage-ledger and findings
+validators. The companions
 stay reachable because the skill's resource base is the vendored
 `skills/security-audit/` directory, so the relative links inside `SKILL.md`
 resolve to the real files.
