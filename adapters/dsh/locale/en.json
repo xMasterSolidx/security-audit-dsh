@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Security audit",
+    "description": "Cloudflare's security-audit skill for codebases, APIs, services, CLI tools, libraries, and daemons. Ask a security question or request a focused review and it works as guidance; ask for a full audit or pen test and it runs six phases: reconnaissance, coverage-led hunting, adversarial candidate validation, structured findings, independent record verification, and target-neutral reporting. Ships the whole upstream skill: reconnaissance and hunting guides, fifteen domain attack-class companions, the findings JSON schema, and the zero-dependency ledger and findings validators. Files are vendored verbatim from cloudflare/security-audit-skill under the MIT license. Target-controlled builds, tests and fuzzers only run inside an OS-enforced sandbox; without one, leads stay needs_validation."
+  }
+}

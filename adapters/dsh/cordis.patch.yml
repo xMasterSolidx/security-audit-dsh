@@ -1,0 +1,5 @@
+# security-audit-dsh bundle patch: inserts the host plugin that registers the
+# vendored Cloudflare `security-audit` skill in the Harness skill registry.
+- insert:
+    - id: security-audit
+      name: security-audit-dsh/skills-host

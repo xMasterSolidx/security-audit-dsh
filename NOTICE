@@ -1,0 +1,53 @@
+security-audit-dsh
+==================
+
+Cloudflare's `security-audit` skill, packaged as a
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin bundle.
+
+Port of the security-audit skill:
+  https://github.com/cloudflare/security-audit-skill
+  Copyright (c) 2025-2026 Cloudflare, Inc.
+  Licensed under the MIT License.
+
+The following bundled content is derived from that repository and is used under
+the terms of the MIT License, byte-identical to the commit pinned in
+upstream.lock.json:
+
+  - skills/security-audit/SKILL.md
+  - skills/security-audit/RECONNAISSANCE.md
+  - skills/security-audit/HUNTING.md
+  - skills/security-audit/ATTACK-CLASSES.md
+  - skills/security-audit/MEMORY-SAFETY-AND-BINARY.md
+  - skills/security-audit/AI-AND-LLM.md
+  - skills/security-audit/WEB-PROTOCOL-AND-AUTH.md
+  - skills/security-audit/CLIENT-SIDE.md
+  - skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md
+  - skills/security-audit/CLOUD-AND-DEPLOYMENT.md
+  - skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md
+  - skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md
+  - skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md
+  - skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md
+  - skills/security-audit/VALIDATION-AND-REPORTING.md
+  - skills/security-audit/report-schema.json
+  - skills/security-audit/validate-findings.cjs
+  - skills/security-audit/validate-findings.test.cjs
+  - skills/security-audit/validate-coverage-ledger.cjs
+  - skills/security-audit/validate-coverage-ledger.test.cjs
+
+The copyright notice and permission notice of that MIT license are reproduced in
+the LICENSE file at the root of this package, as the license requires.
+
+The DeepSeek Harness integration layer in this package is original work by
+xMasterSolidx and is released under the same MIT license:
+
+  - adapters/dsh/skills-host.js
+  - adapters/dsh/cordis.patch.yml
+  - adapters/dsh/icon.svg
+  - adapters/dsh/locale/en.json
+  - adapters/dsh/locale/es.json
+  - scripts/write-upstream-lock.mjs
+  - tests/unit/skills.test.mjs
+  - tests/unit/fidelity.test.mjs
+
+Nothing in this package claims endorsement by Cloudflare, Inc. The skill text is
+reproduced unmodified; only the harness adapter around it is new.
