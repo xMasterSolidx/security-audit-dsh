@@ -1,0 +1,5 @@
+# The vendored skill is byte-pinned by sha256 in upstream.lock.json, so Git must
+# never convert its line endings or normalize its encoding on checkout.
+skills/security-audit/** -text
+LICENSE -text
+upstream.lock.json -text

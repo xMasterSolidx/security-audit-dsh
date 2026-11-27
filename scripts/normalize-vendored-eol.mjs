@@ -1,0 +1,25 @@
+// Normalize the vendored files to the exact bytes upstream stores in Git.
+//
+// A Windows checkout of cloudflare/security-audit-skill with core.autocrlf=true
+// produces CRLF working files, while the Git blob itself is LF. This script
+// rewrites the copy in skills/security-audit/ with LF so the shipped bytes are
+// the upstream bytes, and so the flow can be re-run after an upstream bump
+// without depending on the machine's autocrlf setting.
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+
+const ROOT = process.argv[2] ?? '.'
+const DIRECTORY = join(ROOT, 'skills', 'security-audit')
+
+let changed = 0
+for (const entry of readdirSync(DIRECTORY, { withFileTypes: true })) {
+  if (!entry.isFile()) continue
+  const path = join(DIRECTORY, entry.name)
+  const text = readFileSync(path, 'utf8')
+  const normalized = text.replaceAll('\r\n', '\n')
+  if (normalized !== text) {
+    writeFileSync(path, normalized)
+    changed += 1
+  }
+}
+console.log(`normalized ${changed} file(s) to LF in ${DIRECTORY}`)

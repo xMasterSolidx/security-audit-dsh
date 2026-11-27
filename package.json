@@ -14,6 +14,7 @@
   "bugs": { "url": "https://github.com/xMasterSolidx/security-audit-dsh/issues" },
   "scripts": {
     "test": "node --test \"tests/unit/*.test.mjs\"",
+    "normalize:eol": "node scripts/normalize-vendored-eol.mjs .",
     "write:lock": "node scripts/write-upstream-lock.mjs ."
   },
   "exports": {
@@ -52,6 +53,7 @@
     "tests/unit/skills.test.mjs",
     "tests/unit/fidelity.test.mjs",
     "scripts/write-upstream-lock.mjs",
+    "scripts/normalize-vendored-eol.mjs",
     "upstream.lock.json",
     "README.md",
     "LICENSE",

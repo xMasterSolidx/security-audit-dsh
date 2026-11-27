@@ -40,6 +40,13 @@ test('every vendored file is byte-identical to its pinned sha256', () => {
   }
 })
 
+test('no vendored file carries a line ending the upstream blob does not', () => {
+  for (const entry of lock.vendored) {
+    const bytes = readFileSync(join(PKG, entry.path))
+    assert.equal(bytes.includes(Buffer.from('\r\n')), false, `${entry.path} has CRLF; upstream stores LF. Run npm run normalize:eol`)
+  }
+})
+
 test('the package LICENSE is the upstream MIT text with the Cloudflare notice intact', () => {
   const license = readFileSync(join(PKG, 'LICENSE'), 'utf8')
   assert.ok(license.startsWith('MIT License'), 'the license file must be the MIT text')
@@ -69,6 +76,8 @@ test('every runtime file, locale, icon and vendored asset is in files', () => {
     'README.md',
     'LICENSE',
     'NOTICE',
+    'scripts/write-upstream-lock.mjs',
+    'scripts/normalize-vendored-eol.mjs',
   ]
   for (const file of required) assert.ok(manifest.files.includes(file), `${file} is missing from files`)
 })

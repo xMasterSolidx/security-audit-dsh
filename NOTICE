@@ -46,6 +46,7 @@ xMasterSolidx and is released under the same MIT license:
   - adapters/dsh/locale/en.json
   - adapters/dsh/locale/es.json
   - scripts/write-upstream-lock.mjs
+  - scripts/normalize-vendored-eol.mjs
   - tests/unit/skills.test.mjs
   - tests/unit/fidelity.test.mjs
 

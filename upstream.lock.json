@@ -9,103 +9,103 @@
   "vendored": [
     {
       "path": "skills/security-audit/AI-AND-LLM.md",
-      "sha256": "0d57a4d8b1ce05015e867bc89277aabf80f4a3031beba42df4481fc92027f83b",
-      "bytes": 10700
+      "sha256": "7335a95c43554eadefcf03ece639291bb0e038c398a179299e3887ffe06bd2ef",
+      "bytes": 10617
     },
     {
       "path": "skills/security-audit/ATTACK-CLASSES.md",
-      "sha256": "fff6ce0269696d17bda38bfeb27410bdce820f2299cb68a7ceb81883204a3604",
-      "bytes": 15825
+      "sha256": "3ee4f00c6e8c9dcf6dd02dd5ac2a4ceb322e2085f3e9fbe79cf0c6330bc7ef83",
+      "bytes": 15695
     },
     {
       "path": "skills/security-audit/CLIENT-SIDE.md",
-      "sha256": "e9098dc5da89a996e28c25e9e3e3e976ec777a19c4f05c9a04cd4c0d4a3ce120",
-      "bytes": 8677
+      "sha256": "613f6b98f86083e045525c5b60154ffdab122bac35f1e05eb17488e6e453370c",
+      "bytes": 8594
     },
     {
       "path": "skills/security-audit/CLOUD-AND-DEPLOYMENT.md",
-      "sha256": "29514d7c3a9e83d48f1f519e70e8b2fde4e1d1ac92d2500737b6c8be718c3b2d",
-      "bytes": 8377
+      "sha256": "3c80f3088be22345e07b057c056d6ed99fe2b0304f794398964f7ccd5a496ca3",
+      "bytes": 8291
     },
     {
       "path": "skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
-      "sha256": "5c546940150363cb4039038e2c00c080a8d302e7a2e50f72f3960e4c67801b5e",
-      "bytes": 7882
+      "sha256": "307dcb3e24d292715c4a041190e7bb135646a37eb6187619ae01d000a634a4ad",
+      "bytes": 7798
     },
     {
       "path": "skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md",
-      "sha256": "055fec61e744d5ba434cbf0c1f2994b1f83d961f5e43d89cc0bb690d16a11f3b",
-      "bytes": 8828
+      "sha256": "58eae8ee0ca6a46611c501ec5a3ab47fdff88dd7db0d8d74789bbf8bb19d8cb2",
+      "bytes": 8739
     },
     {
       "path": "skills/security-audit/HUNTING.md",
-      "sha256": "b980765f1a616a141044b00e3dcbb7c36ec4d7cf43740d85985d0bdbca9cfe91",
-      "bytes": 22697
+      "sha256": "71c121decea1322c47c718f6e110f1a892980bb4266bd7ac55ef043a213ade09",
+      "bytes": 22446
     },
     {
       "path": "skills/security-audit/MEMORY-SAFETY-AND-BINARY.md",
-      "sha256": "c88390b508fc86838b7b12889499fabf28acfe32ca34f2d4ff655a420264f44f",
-      "bytes": 10614
+      "sha256": "7c8b0dccfb35315cca2455509674d49632b2fe37e1f3aac16c1a496a7e9924a7",
+      "bytes": 10513
     },
     {
       "path": "skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md",
-      "sha256": "2bc534260d9842cc9a6bb15615e58c5350201008880083da78969bdeb657a7ce",
-      "bytes": 7564
+      "sha256": "8b73816fa5b3697c9c40977f0c836b40f01d6e81929ff2720fe83ce089e9a619",
+      "bytes": 7483
     },
     {
       "path": "skills/security-audit/RECONNAISSANCE.md",
-      "sha256": "a02316fae383754621d312215170479685f85c1142b6c117a9a03c6ad8f907e4",
-      "bytes": 16058
+      "sha256": "02ca887aca84de8ae137f1891bd2f0a54f28d3fa6da92a27f54734382b3381a2",
+      "bytes": 15902
     },
     {
       "path": "skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md",
-      "sha256": "a9590f9966de194e51dd7c82f930bc910662f0275357e433e33758756755ec8d",
-      "bytes": 7554
+      "sha256": "4326fab5c92a0b4c420a70196254040105cd794026562130b59bf1a6db3e4baa",
+      "bytes": 7476
     },
     {
       "path": "skills/security-audit/SKILL.md",
-      "sha256": "2a68ab5531dfccedac2b054e0814f2b6517daae9887b3ee40afcc5d8a7063c3a",
-      "bytes": 22218
+      "sha256": "5e3e96a1e438d8f35fef0a1e38f02d4f00e2bdf910401b7dfe00e6779c6dac85",
+      "bytes": 22026
     },
     {
       "path": "skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md",
-      "sha256": "c1eb0a8b9a6ab1e979b214ee70fd8fff4c173d4063fd82df82fc5269cb115c17",
-      "bytes": 7331
+      "sha256": "f372e919940e335468ba1ae09f99026c3986a345f7fe26f8068f132e199f52a5",
+      "bytes": 7258
     },
     {
       "path": "skills/security-audit/VALIDATION-AND-REPORTING.md",
-      "sha256": "943e68578aa1d7031282837d1455cf64d1e95d032c9df09b3f182ce134e89072",
-      "bytes": 18029
+      "sha256": "b892470cb89bb31f33403e050d4bdfbe2cdaef940ade1496fa65e32b2e129449",
+      "bytes": 17843
     },
     {
       "path": "skills/security-audit/WEB-PROTOCOL-AND-AUTH.md",
-      "sha256": "757c5191cc397ad7145ffe5b6ffa438bdd36fefd351da640267630d05f01bfae",
-      "bytes": 12405
+      "sha256": "4f3066dffa23c5635859187be9b96c32f2aff29a688186b91ff0c63e47d62b5c",
+      "bytes": 12300
     },
     {
       "path": "skills/security-audit/report-schema.json",
-      "sha256": "7bea150f30dcef07df1859d33d01406953cf600f6a08250e1e59e10f252e2c4c",
-      "bytes": 14955
+      "sha256": "6575c9de4a62255699ea052ebf9a49ebfb373a32891bcd89af6f55cc84b35519",
+      "bytes": 14494
     },
     {
       "path": "skills/security-audit/validate-coverage-ledger.cjs",
-      "sha256": "db2d1a36031ed1552e1d45cefe1da591ef4eebf2d3f3ee3b0298d07051e3a312",
-      "bytes": 34394
+      "sha256": "2eb280bd2e33c002916f86db9b29f9edfedb6454e5db973c766290465b868ac8",
+      "bytes": 33522
     },
     {
       "path": "skills/security-audit/validate-coverage-ledger.test.cjs",
-      "sha256": "44dd5a6200952fb4f149a3f0dbabdbe116c402c63f0bd2858043207debe39bcc",
-      "bytes": 29223
+      "sha256": "cfb9df26b03469a4279a70e7664a2a5434dd6f8c2c204e91f9b0aeb9dd71e648",
+      "bytes": 28483
     },
     {
       "path": "skills/security-audit/validate-findings.cjs",
-      "sha256": "31dabfb5ed2454e4bfa5000fe0f2600df0df9f7ad1781a2fdb9a98a50f507963",
-      "bytes": 29579
+      "sha256": "e85f232e36bfac0f866f244da50376692d6b45c690beadcb00608b0e6c8b5283",
+      "bytes": 28806
     },
     {
       "path": "skills/security-audit/validate-findings.test.cjs",
-      "sha256": "7c91656073b51cbb7e029e33804de97c1d8c0b52f3521fd60e3978133e8cb73a",
-      "bytes": 27036
+      "sha256": "b92001117a92c4161d43777a0ba2fa182a8a4d97f2304cc8c0cee5331497b73b",
+      "bytes": 26384
     }
   ]
 }
