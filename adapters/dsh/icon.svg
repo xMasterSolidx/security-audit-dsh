@@ -1,12 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Security audit">
   <defs>
-    <mask id="sec-audit-lens">
+    <!-- The lens is hollow: the pupil and the handle cut the shield away so the
+         tile background shows through, while the ring stays in the shield colour. -->
+    <mask id="security-audit-hollow">
       <rect width="36" height="36" fill="#fff"/>
-      <circle cx="15.6" cy="15.4" r="4.9" fill="#000"/>
-      <path d="M19.3 19.2 L24.1 24" stroke="#000" stroke-width="2.7" stroke-linecap="round" fill="none"/>
+      <circle cx="15.4" cy="15.2" r="4.3" fill="#000"/>
+      <path d="M19.9 19.7 L24.6 24.4" stroke="#000" stroke-width="2.6" stroke-linecap="round" fill="none"/>
     </mask>
   </defs>
-  <g fill="#1b6ef3">
-    <path mask="url(#sec-audit-lens)" d="M18 3.2 L29.4 7.3 V16.9 C29.4 24.1 24.7 29.3 18 32.4 C11.3 29.3 6.6 24.1 6.6 16.9 V7.3 Z"/>
-  </g>
+  <path
+    mask="url(#security-audit-hollow)"
+    fill="#1b6ef3"
+    d="M18 3.2 L29.4 7.3 V16.9 C29.4 24.1 24.7 29.3 18 32.4 C11.3 29.3 6.6 24.1 6.6 16.9 V7.3 Z"/>
 </svg>
