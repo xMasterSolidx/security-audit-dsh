@@ -76,7 +76,11 @@ npm test
 ```
 
 `npm run write:lock` regenerates the lock — run it only for an intentional
-upstream bump, and review the resulting diff.
+upstream bump, and review the resulting diff. `npm run normalize:eol` rewrites the
+vendored tree to the LF bytes upstream stores in Git; a Windows clone with
+`core.autocrlf=true` checks those files out as CRLF, and `.gitattributes` marks the
+tree as unconverted so Git does not reintroduce the difference. A test fails on any
+CRLF in a vendored file or on any checksum mismatch.
 
 The one thing the adapter does to the text is what the Harness skill layer does to
 every skill: it strips the YAML frontmatter to read `name` and `description`, and
