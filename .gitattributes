@@ -1,5 +1,10 @@
+# Everything is authored here as LF; keep it that way on every platform so a
+# Windows and a Linux clone produce the same working tree.
+* text=auto eol=lf
+
 # The vendored skill is byte-pinned by sha256 in upstream.lock.json, so Git must
-# never convert its line endings or normalize its encoding on checkout.
+# never convert its line endings or normalize its encoding on checkout. These
+# rules come last because the last matching pattern wins.
 skills/security-audit/** -text
 LICENSE -text
 upstream.lock.json -text
