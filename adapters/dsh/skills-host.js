@@ -53,6 +53,13 @@ export const COMPANION_FILES = [
   'validate-findings.test.cjs',
   'validate-coverage-ledger.cjs',
   'validate-coverage-ledger.test.cjs',
+  'DIFF-REVIEW.md',
+  'UNIT-REVIEW.md',
+  'THREAT-MODEL.md',
+  'DELEGATION.md',
+  'ORG-CONTEXT-TEMPLATE.md',
+  'prompt-parts.md',
+  'FRAMEWORK-DEFAULTS.md',
 ]
 
 const SKILL_NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*$/

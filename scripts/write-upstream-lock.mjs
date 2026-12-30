@@ -11,8 +11,8 @@ const vendored = files.map((file) => {
 const lock = {
   upstream: {
     repository: 'https://github.com/cloudflare/security-audit-skill',
-    commit: 'c1c8a8c1471069fb0e188eeaff69b8e8db6564a8',
-    subject: 'Clarify guidance and full audit modes',
+    commit: 'ff8913ca900023b4b50b7d0db54fb9c321d7d29f',
+    subject: 'Ship the sparse-checkout fixture inside the skill so copy-installed tests pass (#246)',
     license: 'MIT',
     copyright: 'Copyright (c) 2025-2026 Cloudflare, Inc.',
   },

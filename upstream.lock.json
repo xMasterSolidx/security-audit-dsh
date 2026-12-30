@@ -1,86 +1,161 @@
 {
   "upstream": {
     "repository": "https://github.com/cloudflare/security-audit-skill",
-    "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
-    "subject": "Clarify guidance and full audit modes",
+    "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+    "subject": "Ship the sparse-checkout fixture inside the skill so copy-installed tests pass (#246)",
     "license": "MIT",
     "copyright": "Copyright (c) 2025-2026 Cloudflare, Inc."
   },
   "vendored": [
     {
       "path": "skills/security-audit/AI-AND-LLM.md",
-      "sha256": "7335a95c43554eadefcf03ece639291bb0e038c398a179299e3887ffe06bd2ef",
-      "bytes": 10617
+      "sha256": "0e70f2a50c43e995def852bec686f101104599644d8f9930743eecebfed31545",
+      "bytes": 15520
     },
     {
       "path": "skills/security-audit/ATTACK-CLASSES.md",
-      "sha256": "3ee4f00c6e8c9dcf6dd02dd5ac2a4ceb322e2085f3e9fbe79cf0c6330bc7ef83",
-      "bytes": 15695
+      "sha256": "b0f5c101d3ed4e62809c4f83d6621b2bb484dcc83e308587ccc894b60b445e2e",
+      "bytes": 51286
     },
     {
       "path": "skills/security-audit/CLIENT-SIDE.md",
-      "sha256": "613f6b98f86083e045525c5b60154ffdab122bac35f1e05eb17488e6e453370c",
-      "bytes": 8594
+      "sha256": "7b53a42545a59b3a956a1d62ea93d511e7a893a8545d91343208710203a9325a",
+      "bytes": 11765
     },
     {
       "path": "skills/security-audit/CLOUD-AND-DEPLOYMENT.md",
-      "sha256": "3c80f3088be22345e07b057c056d6ed99fe2b0304f794398964f7ccd5a496ca3",
-      "bytes": 8291
+      "sha256": "31a451fda67223aa246357dfa9d956095e9d996e0533cad33332a3db213ec4cb",
+      "bytes": 20075
     },
     {
       "path": "skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
-      "sha256": "307dcb3e24d292715c4a041190e7bb135646a37eb6187619ae01d000a634a4ad",
-      "bytes": 7798
+      "sha256": "b738277d8e6916ef29f01fec895639c8e77e3357c2d03d4a739c30bba20fe3cc",
+      "bytes": 13973
+    },
+    {
+      "path": "skills/security-audit/DELEGATION.md",
+      "sha256": "b2cbd1149a3ac6390f97fdd7846aa866d64ce2b4b5a5a40a2ce08bd43c0d384c",
+      "bytes": 20804
     },
     {
       "path": "skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md",
-      "sha256": "58eae8ee0ca6a46611c501ec5a3ab47fdff88dd7db0d8d74789bbf8bb19d8cb2",
-      "bytes": 8739
+      "sha256": "2b2c2e34d4030b8029878c09745a204ced38f25dbc38037626ec5fad77d5fcc8",
+      "bytes": 15618
+    },
+    {
+      "path": "skills/security-audit/DIFF-REVIEW.md",
+      "sha256": "72111ee3209136701da3af574419f1fbec03dcbc2bdfee6a306744b86cd5d00a",
+      "bytes": 25927
+    },
+    {
+      "path": "skills/security-audit/FRAMEWORK-DEFAULTS.md",
+      "sha256": "f06078c701b67ac345e48033e026fa3b1d25ad4e5b42f4b706a5b54dac1bc667",
+      "bytes": 24605
     },
     {
       "path": "skills/security-audit/HUNTING.md",
-      "sha256": "71c121decea1322c47c718f6e110f1a892980bb4266bd7ac55ef043a213ade09",
-      "bytes": 22446
+      "sha256": "bdb224331a0a28e5679b1b6f7452e86cb6858a5b66b6125dd4a03e95b2a5097d",
+      "bytes": 22897
     },
     {
       "path": "skills/security-audit/MEMORY-SAFETY-AND-BINARY.md",
-      "sha256": "7c8b0dccfb35315cca2455509674d49632b2fe37e1f3aac16c1a496a7e9924a7",
-      "bytes": 10513
+      "sha256": "152ebc802fb7b8cf907a924e57e9d4eca71523a1c9ae920fab51137113e6f2a1",
+      "bytes": 15941
+    },
+    {
+      "path": "skills/security-audit/ORG-CONTEXT-TEMPLATE.md",
+      "sha256": "009d2887fa2289d36cfeb5890f24cba8361f70e92aebb185b462cae09418504e",
+      "bytes": 1825
     },
     {
       "path": "skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md",
-      "sha256": "8b73816fa5b3697c9c40977f0c836b40f01d6e81929ff2720fe83ce089e9a619",
-      "bytes": 7483
+      "sha256": "58473f98f70b6de1ae09d4b5f720bccd4ee96b5a0ffe795818d90cf335cdb961",
+      "bytes": 13922
     },
     {
       "path": "skills/security-audit/RECONNAISSANCE.md",
-      "sha256": "02ca887aca84de8ae137f1891bd2f0a54f28d3fa6da92a27f54734382b3381a2",
-      "bytes": 15902
+      "sha256": "4ce32a57c992780aad9d31485e20566949b97921a7da64e7d35a55de18a74a12",
+      "bytes": 20717
     },
     {
       "path": "skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md",
-      "sha256": "4326fab5c92a0b4c420a70196254040105cd794026562130b59bf1a6db3e4baa",
-      "bytes": 7476
+      "sha256": "70eecfd82e8226d63405c6e69bff9aaba2b37069761caf0b9d94027858c89095",
+      "bytes": 13491
     },
     {
       "path": "skills/security-audit/SKILL.md",
-      "sha256": "5e3e96a1e438d8f35fef0a1e38f02d4f00e2bdf910401b7dfe00e6779c6dac85",
-      "bytes": 22026
+      "sha256": "aaa50f472a339eb6ee810d9f7e6fb695f93c0c33bb426b816e2de62dc1445165",
+      "bytes": 39847
     },
     {
       "path": "skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md",
-      "sha256": "f372e919940e335468ba1ae09f99026c3986a345f7fe26f8068f132e199f52a5",
-      "bytes": 7258
+      "sha256": "81a9548ba685b0393ecb3aadfb9a50160c6e17ed39eefb1098d252f42a99d0a7",
+      "bytes": 14117
+    },
+    {
+      "path": "skills/security-audit/THREAT-MODEL.md",
+      "sha256": "a917b91fbc19a1e9cbdf2594fe26bb5c2bfda55e6240963880bbea1ed8a59ed0",
+      "bytes": 11168
+    },
+    {
+      "path": "skills/security-audit/UNIT-REVIEW.md",
+      "sha256": "8d898b0a97ceb4f7ba19acd86ff47ce3184c42dfe7736f4c51e29915ff991fa8",
+      "bytes": 63537
     },
     {
       "path": "skills/security-audit/VALIDATION-AND-REPORTING.md",
-      "sha256": "b892470cb89bb31f33403e050d4bdfbe2cdaef940ade1496fa65e32b2e129449",
-      "bytes": 17843
+      "sha256": "5908818a9f7d4cf7519860a23fce6f0cc66712f98fd531ae8322e30bf38fcc07",
+      "bytes": 19179
     },
     {
       "path": "skills/security-audit/WEB-PROTOCOL-AND-AUTH.md",
-      "sha256": "4f3066dffa23c5635859187be9b96c32f2aff29a688186b91ff0c63e47d62b5c",
-      "bytes": 12300
+      "sha256": "59d6af76ff6055f8cd25f915f6cf8058a9b31aa2c6d3c4d5402188dac0e2345a",
+      "bytes": 27359
+    },
+    {
+      "path": "skills/security-audit/advise.cjs",
+      "sha256": "b4f5dc2c42fd1cd06f7e1c9a57f9bf21d5aef1c0929761101ff45822e7a60b7f",
+      "bytes": 37654
+    },
+    {
+      "path": "skills/security-audit/advise.test.cjs",
+      "sha256": "bab99c624b9aca4f46e28eee42b036acbbf4a53ede38dfc0f4b236e3da47c527",
+      "bytes": 27160
+    },
+    {
+      "path": "skills/security-audit/attack-classes.cjs",
+      "sha256": "554f5222b43f1bbb61dea86839977980f07cf08408cd8963eab6d80b7c9e311a",
+      "bytes": 23695
+    },
+    {
+      "path": "skills/security-audit/attack-classes.test.cjs",
+      "sha256": "f8eeebf21bc7876593c0e6dfdca09114832c22144914ac8c601223f80eb29358",
+      "bytes": 24884
+    },
+    {
+      "path": "skills/security-audit/framework-defaults.cjs",
+      "sha256": "ddcf71422005095c78761b6c0cecf99d1817856775db467760d79d4189de35af",
+      "bytes": 5482
+    },
+    {
+      "path": "skills/security-audit/framework-defaults.test.cjs",
+      "sha256": "b95cb48edd7b1be3a070ee40bd38b057ac69aed3337aafe45fedb9ac5a0b2b6d",
+      "bytes": 14690
+    },
+    {
+      "path": "skills/security-audit/org-context.cjs",
+      "sha256": "f5d7e9a6d574ab8cfa25c38dbbfbb514f5b0fde1175842644e361e12b6f23e90",
+      "bytes": 5227
+    },
+    {
+      "path": "skills/security-audit/org-context.test.cjs",
+      "sha256": "25bf6ad93944c573a2482d28896d36ddb79686eae26e90280a8dce2a10a99f58",
+      "bytes": 10932
+    },
+    {
+      "path": "skills/security-audit/prompt-parts.md",
+      "sha256": "662ef53ca93fc540c87404a5cb7b622529195cd58a25dc58141e43de7c83a8b8",
+      "bytes": 9726
     },
     {
       "path": "skills/security-audit/report-schema.json",
@@ -88,24 +163,59 @@
       "bytes": 14494
     },
     {
+      "path": "skills/security-audit/safe-git.cjs",
+      "sha256": "4ce6fc80548450a47278d2d2b10ac796894830566e29754fee2a50b4b06e6953",
+      "bytes": 12020
+    },
+    {
+      "path": "skills/security-audit/safe-git.test.cjs",
+      "sha256": "2d0b5cefbbe5ada4ece79de21ef0e884de7af81f0a7d3744d3c8128412ccc997",
+      "bytes": 19710
+    },
+    {
+      "path": "skills/security-audit/safe-open.cjs",
+      "sha256": "96b5efcd4e8335f9662a086b494c895f21dcc00b2570e79042abae7fdb4e57f7",
+      "bytes": 7227
+    },
+    {
+      "path": "skills/security-audit/safe-open.test.cjs",
+      "sha256": "2ee8ae62452fd3fbf7bf4df45b41f89878eea20fa4d2ff80c8f6c37f6d6f5187",
+      "bytes": 18797
+    },
+    {
+      "path": "skills/security-audit/scan-deps-zip.test.cjs",
+      "sha256": "5a6a44048372de84365e79b4468a463c213c0136702f9e5ab6ca4448f8b7774d",
+      "bytes": 3850
+    },
+    {
+      "path": "skills/security-audit/target-files.cjs",
+      "sha256": "0dc8f4b12379546389524e9404b201d0426fe44ed6e85dca563b84885af323f3",
+      "bytes": 10421
+    },
+    {
+      "path": "skills/security-audit/target-files.test.cjs",
+      "sha256": "6ad5c01920fe5b6c666709f1b5b510e446e07f0710af0949f3707cbbd023a8a9",
+      "bytes": 32587
+    },
+    {
       "path": "skills/security-audit/validate-coverage-ledger.cjs",
-      "sha256": "2eb280bd2e33c002916f86db9b29f9edfedb6454e5db973c766290465b868ac8",
-      "bytes": 33522
+      "sha256": "3e7a1e27eb92dd3ae8dda796f4959e4ed907dff6ed403def7a364d972bfb8bb5",
+      "bytes": 42299
     },
     {
       "path": "skills/security-audit/validate-coverage-ledger.test.cjs",
-      "sha256": "cfb9df26b03469a4279a70e7664a2a5434dd6f8c2c204e91f9b0aeb9dd71e648",
-      "bytes": 28483
+      "sha256": "d2aa108318fbdd5aac9cc836451f0a771b4c6771a14c2f365edb192dba4115a5",
+      "bytes": 59793
     },
     {
       "path": "skills/security-audit/validate-findings.cjs",
-      "sha256": "e85f232e36bfac0f866f244da50376692d6b45c690beadcb00608b0e6c8b5283",
-      "bytes": 28806
+      "sha256": "f66b37915410d2aa5c6106a87ef68ab7acd2dbf1177b4bd29abb10cb22eb4acf",
+      "bytes": 38281
     },
     {
       "path": "skills/security-audit/validate-findings.test.cjs",
-      "sha256": "b92001117a92c4161d43777a0ba2fa182a8a4d97f2304cc8c0cee5331497b73b",
-      "bytes": 26384
+      "sha256": "61767b469ccf8cd6933d0a791f49a33d86ba079b17dce99df1355c4507a6aaac",
+      "bytes": 55296
     }
   ]
 }

@@ -11,15 +11,23 @@ import { join } from 'node:path'
 const ROOT = process.argv[2] ?? '.'
 const DIRECTORY = join(ROOT, 'skills', 'security-audit')
 
-let changed = 0
-for (const entry of readdirSync(DIRECTORY, { withFileTypes: true })) {
-  if (!entry.isFile()) continue
-  const path = join(DIRECTORY, entry.name)
-  const text = readFileSync(path, 'utf8')
-  const normalized = text.replaceAll('\r\n', '\n')
-  if (normalized !== text) {
-    writeFileSync(path, normalized)
-    changed += 1
+function walk(dir) {
+  let changed = 0
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const path = join(dir, entry.name)
+    if (entry.isFile()) {
+      const text = readFileSync(path, 'utf8')
+      const normalized = text.replaceAll('\r\n', '\n')
+      if (normalized !== text) {
+        writeFileSync(path, normalized)
+        changed += 1
+      }
+    } else if (entry.isDirectory()) {
+      changed += walk(path)
+    }
   }
+  return changed
 }
+
+const changed = walk(DIRECTORY)
 console.log(`normalized ${changed} file(s) to LF in ${DIRECTORY}`)
